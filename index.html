@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Page</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
     <header>
@@ -20,10 +21,11 @@
     </header>
     <main>
         <section>
-            <h2>Welcome to my portfolio</h2>
+            <h2 id="greeting">Welcome to my portfolio</h2>
             <img class="avatar" src="images/avatar.png" alt="My GitHub avatar" width="96" height="96">
             <p>Computer Science and Video Game Programming Student</p>
-            <p>This portfolio brings together my web programming assignments and my work on a browser game.</p>
+            <button type="button" id="intro-button" aria-expanded="false" aria-controls="extra-intro" hidden>Read more</button>
+            <p id="extra-intro">This portfolio brings together my web programming assignments and my work on a browser game.</p>
         </section>
         <section>
             <h2>Skills</h2>
