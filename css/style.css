@@ -103,7 +103,24 @@ button:hover {
     background: white;
     border: 1px solid #c6d4d8;
     border-radius: 0.4rem;
+}
+
+.skill-list button {
+    width: 100%;
     padding: 0.75rem 1rem;
+    background: white;
+    color: #00596b;
+    font-weight: bold;
+}
+
+.skill-list button:hover,
+.skill-list button[aria-expanded="true"] {
+    background: #e1eff0;
+}
+
+.skill-list p {
+    margin: 0.75rem 1rem;
+    overflow-wrap: anywhere;
 }
 
 @media (max-width: 40rem) {

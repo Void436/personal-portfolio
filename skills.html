@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Skills</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/details.js" defer></script>
 </head>
 <body>
     <header>
@@ -22,34 +23,88 @@
         <section>
             <h2>Front-End Development</h2>
             <ul class="skill-list">
-                <li>HTML5</li>
-                <li>CSS3</li>
-                <li>JavaScript</li>
-                <li>Responsive Design</li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="html-example" aria-expanded="false">HTML5</button>
+                    <p id="html-example" hidden>A booking form uses a label for each field and a select menu for movie choices.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="css-example" aria-expanded="false">CSS3</button>
+                    <p id="css-example" hidden>CSS Grid puts the skill cards into two columns with a gap between them.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="javascript-example" aria-expanded="false">JavaScript</button>
+                    <p id="javascript-example" hidden>A click on Course topics shows or hides the list on the About page.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="responsive-example" aria-expanded="false">Responsive Design</button>
+                    <p id="responsive-example" hidden>On narrow screens, the skill cards switch to one column.</p>
+                </li>
             </ul>
         </section>
         <section>
             <h2>Programming Concepts</h2>
             <ul class="skill-list">
-                <li>Variables and Data Types</li>
-                <li>Conditional Statements</li>
-                <li>Loops</li>
-                <li>Functions</li>
-                <li>Arrays</li>
-                <li>Objects</li>
-                <li>Classes and Constructors</li>
-                <li>Inheritance</li>
-                <li>Static Methods</li>
-                <li>DOM Manipulation</li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="variables-example" aria-expanded="false">Variables and Data Types</button>
+                    <p id="variables-example" hidden>A product name is a string. Its price is a number.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="conditions-example" aria-expanded="false">Conditional Statements</button>
+                    <p id="conditions-example" hidden>If the price is negative, the form asks for a valid price.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="loops-example" aria-expanded="false">Loops</button>
+                    <p id="loops-example" hidden>A loop adds one table row for each product in a list.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="functions-example" aria-expanded="false">Functions</button>
+                    <p id="functions-example" hidden>A function can refresh the product table after an item is added.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="arrays-example" aria-expanded="false">Arrays</button>
+                    <p id="arrays-example" hidden>An array keeps the products in one list. The push method adds a new item.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="objects-example" aria-expanded="false">Objects</button>
+                    <p id="objects-example" hidden>A product object groups its ID, name, price and description.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="classes-example" aria-expanded="false">Classes and Constructors</button>
+                    <p id="classes-example" hidden>A Product constructor can set the name and price of each new product.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="inheritance-example" aria-expanded="false">Inheritance</button>
+                    <p id="inheritance-example" hidden>A Book class can extend Product to reuse its name and price and add an author.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="static-example" aria-expanded="false">Static Methods</button>
+                    <p id="static-example" hidden>A static method like Product.isValidPrice(5) can check a price before a product is created.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="dom-example" aria-expanded="false">DOM Manipulation</button>
+                    <p id="dom-example" hidden>JavaScript can add a row to a table without reloading the page.</p>
+                </li>
             </ul>
         </section>
         <section>
             <h2>Development Tools</h2>
             <ul class="skill-list">
-                <li>Visual Studio Code</li>
-                <li>Browser Developer Tools</li>
-                <li>GitHub</li>
-                <li>GitHub Pages</li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="vscode-example" aria-expanded="false">Visual Studio Code</button>
+                    <p id="vscode-example" hidden>The Explorer panel shows the HTML pages and their CSS and JavaScript folders.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="devtools-example" aria-expanded="false">Browser Developer Tools</button>
+                    <p id="devtools-example" hidden>The browser’s device toolbar lets you check how the menu wraps on a phone.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="github-example" aria-expanded="false">GitHub</button>
+                    <p id="github-example" hidden>A commit records a change. A push sends that commit to the repository on GitHub.</p>
+                </li>
+                <li>
+                    <button type="button" class="details-button" aria-controls="pages-example" aria-expanded="false">GitHub Pages</button>
+                    <p id="pages-example" hidden>GitHub Pages publishes the HTML, CSS and JavaScript files from the main branch.</p>
+                </li>
             </ul>
         </section>
     </main>
