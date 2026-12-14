@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.000
+Linux in open source operating system
+
+00:00:02.000 --> 00:00:04.000
+that makes it possible for humans to
+
+00:00:04.000 --> 00:00:06.000
+play with computers it was created in
+
+00:00:06.000 --> 00:00:09.000
+1991 by University of Helsinki student
+
+00:00:09.000 --> 00:00:11.000
+Linus Torvalds his goal was to create a
+
+00:00:11.000 --> 00:00:13.000
+free version of the Minix operating
+
+00:00:13.000 --> 00:00:15.000
+system which itself was based on Unix
+
+00:00:15.000 --> 00:00:17.000
+today it's used everywhere like the vast
+
+00:00:17.000 --> 00:00:19.000
+majority of web servers embedded apps
+
+00:00:19.000 --> 00:00:21.000
+like your smart TV mobile devices
+
+00:00:21.000 --> 00:00:23.000
+running Android and is by far the best
+
+00:00:23.000 --> 00:00:25.000
+choice for your personal computer with
+
+00:00:25.000 --> 00:00:26.000
+many different distros to choose from
+
+00:00:26.000 --> 00:00:29.000
+like Debian Arch and Fedora just to name
+
+00:00:29.000 --> 00:00:32.000
+a few just like Windows or Mac OS Linux
+
+00:00:32.000 --> 00:00:34.000
+is an operating system that manages a
+
+00:00:34.000 --> 00:00:36.000
+computer's memory and processes allowing
+
+00:00:36.000 --> 00:00:38.000
+Hardware to communicate with software
+
+00:00:38.000 --> 00:00:40.000
+when you fire up a Linux machine a
+
+00:00:40.000 --> 00:00:41.000
+bootloader will first put the system
+
+00:00:41.000 --> 00:00:43.000
+into memory at its core we have the
+
+00:00:43.000 --> 00:00:45.000
+kernel which is like a seed from which
+
+00:00:45.000 --> 00:00:47.000
+the rest of the operating system grows
+
+00:00:47.000 --> 00:00:49.000
+it's divided into multiple smaller
+
+00:00:49.000 --> 00:00:51.000
+subsystems like a process scheduler
+
+00:00:51.000 --> 00:00:53.000
+device drivers and a memory manager
+
+00:00:53.000 --> 00:00:55.000
+they're exposed with a system call
+
+00:00:55.000 --> 00:00:57.000
+interface which itself is wrapped with
+
+00:00:57.000 --> 00:00:59.000
+the c standard Library which provides an
+
+00:00:59.000 --> 00:01:01.000
+API that user applications can interact
+
+00:01:01.000 --> 00:01:03.000
+with now beyond the kernel we have
+
+00:01:03.000 --> 00:01:05.000
+applications that make the OS usable for
+
+00:01:05.000 --> 00:01:08.000
+humans which are provided primarily via
+
+00:01:08.000 --> 00:01:10.000
+the gnu project like a shell to interact
+
+00:01:10.000 --> 00:01:11.000
+with the kernel from the command line
+
+00:01:11.000 --> 00:01:13.000
+windowing systems on desktop developer
+
+00:01:13.000 --> 00:01:15.000
+utilities and countless other
+
+00:01:15.000 --> 00:01:17.000
+applications to get started install your
+
+00:01:17.000 --> 00:01:19.000
+favorite Linux distro open the terminal
+
+00:01:19.000 --> 00:01:21.000
+and notice how we're logged in as the
+
+00:01:21.000 --> 00:01:23.000
+root user on a specific Linux machine
+
+00:01:23.000 --> 00:01:25.000
+currently we're in the home directory of
+
+00:01:25.000 --> 00:01:27.000
+the root user which is shortened to this
+
+00:01:27.000 --> 00:01:29.000
+tilde character show its full name with
+
+00:01:29.000 --> 00:01:31.000
+the print working directory command now
+
+00:01:31.000 --> 00:01:32.000
+use change directories with a double
+
+00:01:32.000 --> 00:01:34.000
+period to go to the root of the file
+
+00:01:34.000 --> 00:01:36.000
+system use the ls command to print all
+
+00:01:36.000 --> 00:01:38.000
+the subdirectories here these are your
+
+00:01:38.000 --> 00:01:40.000
+critical system files let's go back home
+
+00:01:40.000 --> 00:01:43.000
+with CD tilde now create a new file with
+
+00:01:43.000 --> 00:01:44.000
+touch then edit it from the terminal
+
+00:01:44.000 --> 00:01:48.000
+with a tool like VI Vim Nano or emacs in
+
+00:01:48.000 --> 00:01:49.000
+Vim type Ida insert write your
+
+00:01:49.000 --> 00:01:52.000
+screenplay hit Escape then colon WQ to
+
+00:01:52.000 --> 00:01:54.000
+write it to the file system now use the
+
+00:01:54.000 --> 00:01:56.000
+cat command to read the file if it's
+
+00:01:56.000 --> 00:01:58.000
+really big use grep to find all the
+
+00:01:58.000 --> 00:02:00.000
+lines in that file that contain in a
+
+00:02:00.000 --> 00:02:02.000
+search term or pattern if we want to see
+
+00:02:02.000 --> 00:02:04.000
+how big that file is we can enter the
+
+00:02:04.000 --> 00:02:06.000
+disk usage command every file has an
+
+00:02:06.000 --> 00:02:08.000
+owner and a set of permissions assigned
+
+00:02:08.000 --> 00:02:09.000
+to it we can change the owner with the
+
+00:02:09.000 --> 00:02:11.000
+Chone command or its permissions with
+
+00:02:11.000 --> 00:02:13.000
+chamod now if your current user doesn't
+
+00:02:13.000 --> 00:02:15.000
+have proper permissions you can put
+
+00:02:15.000 --> 00:02:17.000
+super user do in front of any command to
+
+00:02:17.000 --> 00:02:19.000
+run it with elevated privileges to
+
+00:02:19.000 --> 00:02:21.000
+install new software on this machine we
+
+00:02:21.000 --> 00:02:23.000
+can use a package manager like Advanced
+
+00:02:23.000 --> 00:02:24.000
+package tool which will retrieve the
+
+00:02:24.000 --> 00:02:26.000
+code from the cloud and place it in the
+
+00:02:26.000 --> 00:02:28.000
+proper location on your system we just
+
+00:02:28.000 --> 00:02:29.000
+went through a bunch of commands let's
+
+00:02:29.000 --> 00:02:31.000
+recap everything with history this has
+
+00:02:31.000 --> 00:02:34.000
+been Linux in 100 seconds if you want to
+
+00:02:34.000 --> 00:02:35.000
+see more short videos like this hit the
+
+00:02:35.000 --> 00:02:37.000
+like button and subscribe thanks for
+
+00:02:37.000 --> 00:02:39.000
+watching and I will see you in the next
+
+00:02:39.000 --> 00:02:41.000
+one

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Form</title>
+    <style>
+        fieldset { min-width: 0; }
+        input, select, textarea { max-width: 100%; box-sizing: border-box; }
+    </style>
+</head>
+<body>
+
+    <h1>Movie Ticket Booking Form</h1>
+
+    <p>Practice form. Use sample details only.</p>
+    <form method="dialog" autocomplete="off">
+
+        <fieldset>
+            <legend>Customer Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" minlength="2" maxlength="25" placeholder="Enter your full name" required/><br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="example@email.com" required/><br><br>
+            <label for="phone">Phone:</label>
+            <input type="number" name="phone" id="phone" min="999999999" max="9999999999" placeholder="514-555-1234" required/><br><br>
+            <label for="website">Website:</label>
+            <input type="url" name="website" id="website" placeholder="https://example.com"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Movie Information</legend>
+            <label for="movie">Choose A Movie:</label>
+            <select name="movie" id="movie" required>
+                <option value="TheMatrix">The Matrix</option>
+                <option value="KillBill">Kill Bill</option>
+                <option value="Deadpool">Deadpool</option>
+                <option value="The Candidate">The Candidate</option>
+                <option value="Hardcore Henry">Hardcore Henry</option>
+            </select><br><br>
+            <label for="search">Search For A Movie:</label>
+            <input type="search" name="search" id="search"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Show Information</legend>
+            <label for="date">Show Date:</label>
+            <input type="date" name="date" id="date"><br><br>
+            <label for="time">Show Time:</label>
+            <input type="time" name="time" id="time"><br><br>
+            <label for="datetime">Special Event:</label>
+            <input type="datetime-local" name="datetime" id="datetime"><br><br>
+            <label for="month">Preferred Month:</label>
+            <input type="month" name="month" id="month"><br><br>
+            <label for="week">Preferred Week:</label>
+            <input type="week" name="week" id="week"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Ticket Information</legend>
+            <label for="ticketamount">Number Of Tickets:</label>
+            <select name="ticketamount" id="ticketamount" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select><br><br>
+            <label>Ticket Type:</label><br><br>
+            <input type="radio" name="tickettype" value="adult" id="adult" required>
+            <label for="adult">Adult</label><br>
+            <input type="radio" name="tickettype" value="child" id="child">
+            <label for="child">Child</label><br>
+            <input type="radio" name="tickettype" value="senior" id="senior">
+            <label for="senior">Senior</label><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Movie Extras</legend>
+            <br><label>Select your extras:</label><br><br>
+            <input type="checkbox" name="popcorn" id="popcorn">
+            <label for="popcorn">Popcorn</label><br>
+            <input type="checkbox" name="softdrink" id="softdrink">
+            <label for="softdrink">Soft Drink</label><br>
+            <input type="checkbox" name="nachos" id="nachos">
+            <label for="nachos">Nachos</label><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Movie Preferences</legend>
+            <label for="volume">Trailer Volume: </label>
+            <input type="range" name="volume" id="volume" min="0" max="100"><br><br>
+            <label for="color">Favorite Theme Color:</label>
+            <input type="color" id="color"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>File Upload</legend>
+            <label for="file">Upload A Movie Poster:</label>
+            <input type="file" name="file" id="file" placeholder="Choose File"><br><br>
+            <label for="files">Upload Multiple Files:</label>
+            <input type="file" name="files" id="files" placeholder="Choose Files" multiple><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Comments And Requests</legend>
+            <label for="comments">Special Requests:</label><br>
+            <textarea name="comments" id="comments" cols="30" rows="5" placeholder="Enter your special requests..."></textarea><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Booking Security</legend>
+            <label for="code">4-Digit Booking Code:</label>
+            <input type="text" inputmode="numeric" pattern="[0-9]{4}" name="code" id="code" placeholder="1234" required><br>
+        </fieldset>
+
+        <br>
+
+        <label for="cinema">Selected Cinema</label>
+        <select name="cinema" id="cinema">
+            <option value="downtown">Downtown Cinema</option>
+            <option value="laval">Laval Cinema</option>
+            <option value="nunsisland">Nun's Island Cinema</option>
+        </select>
+
+        <br><br>
+
+        <label for="discount">Discount Code:</label>
+        <input type="text" name="discount" id="discount" placeholder="Currently Unavailable" disabled>
+
+        <br><br>
+
+        <button type="submit">Book Tickets</button>
+        <button type="reset">Clear form</button>
+        <p id="result" role="status"></p>
+
+    </form>
+
+    <script>
+        const form = document.querySelector("form");
+        const result = document.getElementById("result");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            result.textContent = "Form complete. This demo does not book tickets.";
+        });
+
+        form.addEventListener("reset", function () {
+            result.textContent = "";
+        });
+    </script>
+
+</body>
+</html>
