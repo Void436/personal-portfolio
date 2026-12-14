@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/details.js" defer></script>
 </head>
 <body>
     <header>
@@ -24,6 +25,12 @@
         </section>
         <section>
             <h2>Education</h2>
+            <button type="button" class="details-button" aria-controls="course-topics" aria-expanded="false">Course topics</button>
+            <ul id="course-topics" hidden>
+                <li>HTML forms, images, audio and video</li>
+                <li>Responsive layouts with Flexbox and CSS Grid</li>
+                <li>JavaScript functions, arrays and objects</li>
+            </ul>
         </section>
         <section>
             <h2>Technical Skills</h2>

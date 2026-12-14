@@ -72,3 +72,20 @@ a:hover {
 button:hover {
     background: #173a48;
 }
+
+.details-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    text-align: left;
+}
+
+.details-button::after {
+    content: "+";
+    font-size: 1.25rem;
+}
+
+.details-button[aria-expanded="true"]::after {
+    content: "−";
+}
