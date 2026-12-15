@@ -1,0 +1,263 @@
+body{
+    margin: 0;
+}
+
+header{
+    background-color: darkblue;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    color: white;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+
+    color: white;
+    text-decoration: none;
+}
+
+button{
+
+    border: none;
+    border-radius: 5px;
+
+}
+
+#explorebtn{
+    background-color: #f9981a;
+    font-size: 14px;
+    width: 150px;
+    height: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+#home{
+    background-color: lightblue;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+#intro{
+    width: 50%;
+
+}
+
+#intro h1{
+
+    font-size: 40px;
+    color: darkblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#intro p{
+    font-size: 18px;
+}
+
+#picture{
+    background-color: teal;
+    width: 50%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+#picture img{
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+}
+
+#destinations{
+    background-color: lightgray;
+    padding: 40px;
+}
+
+#destinations h2{
+    color: darkblue;
+    text-align: center;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#destinationcards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#banff{
+    background-color: white;
+    width: 200px;
+    padding: 10px;
+}
+
+#destinationcards h4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: darkblue;
+}
+
+#destinations button{
+
+    color: white;
+    background-color: darkblue;
+    display: inline-block;
+    width: 120px;
+    height: 40px;
+
+}
+
+#vancouver{
+    background-color: white;
+    width: 200px;
+    padding: 10px;
+}
+
+#montreal{
+    background-color: white;
+    width: 200px;
+    padding: 10px;
+}
+
+#toronto{
+    background-color: white;
+    width: 200px;
+    padding: 10px;
+}
+
+#banffimage{
+    background-color: lightblue;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#banffimage img{
+
+    height: 40px;
+    width: 40px;
+}
+
+#vancouverimage{
+    background-color: lightblue;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#vancouverimage img{
+
+    height: 40px;
+    width: 40px;
+}
+
+#montrealimage{
+    background-color: lightblue;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#montrealimage img{
+
+    height: 40px;
+    width: 40px;
+}
+
+#torontoimage{
+    background-color: lightblue;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#torontoimage img{
+
+    height: 40px;
+    width: 40px;
+}
+
+#adventures{
+    background-color: lightyellow;
+    padding: 40px;
+}
+
+#adventures h2{
+
+    color: darkblue;
+    text-align: center;
+
+}
+
+#adventurecards{
+    display: flex;
+    justify-content:space-evenly;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-content: center;
+    text-align: center;
+}
+
+#places{
+    background-color: white;
+    width: 20%;
+    padding: 20px;
+}
+
+#activities{
+    background-color: white;
+    width: 20%;
+    padding: 20px;
+}
+
+#memories{
+    background-color: white;
+    width: 20%;
+    padding: 20px;
+}
+
+#moments{
+    background-color: white;
+    width: 20%;
+    padding: 20px;
+}
+
+#blackedout{
+
+    background-color: black;
+    height: 10px;
+    width: 100%;
+
+}
+
+#adventures img{
+
+    width: 40px;
+    height: 40px;
+
+}
+
+@media (max-width: 900px) {
+    header, nav, #destinationcards, #adventurecards { flex-wrap: wrap; }
+    #home { flex-direction: column; padding: 1rem; }
+    #intro, #picture, #adventurecards > div { width: 100%; }
+    #intro h1 { font-size: 2rem; }
+    #destinations, #adventures { padding: 1rem; }
+}

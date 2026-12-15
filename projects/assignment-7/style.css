@@ -1,0 +1,144 @@
+body{
+
+    margin: 0;
+    font-family: Arial;
+
+}
+
+header{
+
+    background-color: #142442;
+    color: white;
+    padding: 30px 100px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav{
+
+    display: flex;
+    gap: 25px;
+
+}
+
+nav a{
+
+    color: white;
+    text-decoration: none;
+
+}
+
+#welcome{
+
+    background-color: #e4edff;
+    height: 280px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#welcome p{
+
+    text-align: center;
+
+}
+
+#welcome button{
+
+    background-color: orange;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 3px;
+    font-weight: bold;
+
+}
+
+#services{
+
+    background-color: #fcf9f9;
+    padding: 40px 100px;
+
+}
+
+#services h2{
+
+    text-align: center;
+
+}
+
+#servicecards{
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+.card{
+
+    border-radius: 5px;
+    background-color: rgb(235, 233, 233);
+    padding: 30px;
+    text-align: center;
+
+}
+
+#about{
+
+    padding: 60px 100px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    align-items: center;
+
+}
+
+#computer{
+
+    background-color: #dce8ff;
+    height: 130px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#computer img{
+
+    width: 50px;
+    height: 50px;
+
+}
+
+footer{
+
+    background-color: #142442;
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+h1, h2, h4{
+
+    color: #112a57;
+
+}
+
+@media (max-width: 800px) {
+    header, nav, footer { flex-wrap: wrap; }
+    header, footer, #welcome, #services, #about { padding: 1rem; }
+    #servicecards, #about { grid-template-columns: 1fr; }
+    #welcome { text-align: center; height: auto; }
+}
