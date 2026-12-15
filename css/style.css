@@ -128,3 +128,43 @@ button:hover {
         grid-template-columns: 1fr;
     }
 }
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 1.5rem;
+}
+
+.projects article {
+    padding: 1rem;
+    border: 1px solid #c6d4d8;
+    border-radius: 0.5rem;
+    background: white;
+}
+
+.projects img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #dce4e5;
+}
+
+.projects h2 {
+    margin: 1rem 0 0.5rem;
+}
+
+.projects p {
+    margin: 0 0 0.5rem;
+}
+
+.projects small {
+    color: #445e68;
+}
+
+.projects article div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-weight: bold;
+}
