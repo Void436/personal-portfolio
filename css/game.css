@@ -34,3 +34,14 @@
     min-width: 9rem;
     padding: 0.65rem;
 }
+
+.board button.lit {
+    outline: 4px solid #192c35;
+    outline-offset: 3px;
+    filter: brightness(1.6);
+    color: #111;
+}
+
+#start:disabled {
+    opacity: 0.65;
+}
