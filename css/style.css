@@ -181,7 +181,8 @@ button:hover {
     flex: 1 1 16rem;
 }
 
-.project-controls input {
+.project-controls input,
+.project-controls select {
     display: block;
     width: 100%;
     padding: 0.65rem;
