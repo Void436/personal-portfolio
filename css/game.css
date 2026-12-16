@@ -1,0 +1,36 @@
+.game {
+    max-width: 34rem;
+    text-align: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        ". up ."
+        "left . right"
+        ". down .";
+    max-width: 23rem;
+    margin: 2rem auto;
+}
+
+.board button {
+    aspect-ratio: 1;
+    padding: 0.25rem;
+    font-weight: bold;
+    border-radius: 1rem;
+}
+
+#up { grid-area: up; background: #126599; }
+#left { grid-area: left; background: #a3401c; }
+#right { grid-area: right; background: #7043a0; }
+#down { grid-area: down; background: #087058; }
+
+.game button:disabled {
+    cursor: default;
+}
+
+#start {
+    min-width: 9rem;
+    padding: 0.65rem;
+}

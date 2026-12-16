@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Game</title>
+    <title>Direction Recall</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/game.css">
 </head>
 <body>
     <header>
@@ -13,12 +14,21 @@
             <a href="about.html">About Me</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
-            <a href="game.html">Game</a>
+            <a href="game.html" aria-current="page">Game</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
-    <main>
-        <h1>Game</h1>
+    <main class="game">
+        <h1>Direction Recall</h1>
+        <p>Watch the directions light up, then repeat them in order. Each round adds one step. Complete five rounds to win. A wrong move ends the game.</p>
+        <div class="board">
+            <button id="up" disabled>↑ Up</button>
+            <button id="left" disabled>← Left</button>
+            <button id="right" disabled>Right →</button>
+            <button id="down" disabled>↓ Down</button>
+        </div>
+        <p>Score <strong id="score">0</strong> / 5</p>
+        <button id="start" disabled>Start</button>
     </main>
     <footer>
         <p>Copyright &copy; 2026</p>
