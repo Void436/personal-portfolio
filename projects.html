@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/projects.js" defer></script>
 </head>
 <body>
     <header>
@@ -19,6 +20,12 @@
     </header>
     <main>
         <h1>My Projects</h1>
+        <div class="project-controls">
+            <label>Search by title
+                <input type="search" id="search" placeholder="Find a project">
+            </label>
+        </div>
+        <p id="no-results" role="status" hidden>No matching projects.</p>
         <div class="projects">
             <article>
                 <img src="images/projects/assignment-1.png" alt="" width="800" height="460">

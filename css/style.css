@@ -168,3 +168,27 @@ button:hover {
     margin-top: 1rem;
     font-weight: bold;
 }
+
+.project-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-controls label {
+    font-weight: bold;
+    flex: 1 1 16rem;
+}
+
+.project-controls input {
+    display: block;
+    width: 100%;
+    padding: 0.65rem;
+    margin-top: 0.35rem;
+    font: normal 1rem Arial, sans-serif;
+    color: inherit;
+    background: white;
+    border: 1px solid #67828c;
+    border-radius: 0.35rem;
+}
