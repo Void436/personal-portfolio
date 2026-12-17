@@ -6,6 +6,7 @@
     <title>Home Page</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
+    <script src="js/details.js" defer></script>
 </head>
 <body>
     <header>
@@ -25,6 +26,12 @@
         </section>
         <section>
             <h2>Skills</h2>
+            <button type="button" class="details-button" aria-expanded="false" aria-controls="skill-topics">Browse by topic</button>
+            <ul id="skill-topics" hidden>
+                <li><a href="skills.html#front-end">Front-End Development</a></li>
+                <li><a href="skills.html#programming">Programming Concepts</a></li>
+                <li><a href="skills.html#tools">Development Tools</a></li>
+            </ul>
         </section>
         <section>
             <h2>Featured project</h2>
