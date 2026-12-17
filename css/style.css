@@ -217,12 +217,23 @@ button:hover {
     column-gap: 1rem;
 }
 
-.contact label {
-    display: block;
+.contact .field {
     flex: 1 1 15rem;
     min-width: 0;
     margin-bottom: 1rem;
+}
+
+.contact label {
     font-weight: bold;
+}
+
+.contact [aria-invalid="true"] {
+    border-color: #a12425;
+}
+
+.contact .error {
+    color: #a12425;
+    font-size: 0.95rem;
 }
 
 .contact textarea {

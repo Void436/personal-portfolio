@@ -27,19 +27,27 @@
             <p>All fields are required. This demo checks your message in the browser without sending it.</p>
 
             <div class="contact-row">
-                <label>Full name
-                    <input type="text" id="full-name" name="name" autocomplete="name" required>
-                </label>
-                <label>Email address
-                    <input type="email" id="email" name="email" autocomplete="email" required>
-                </label>
+                <div class="field">
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="name" autocomplete="name" aria-describedby="full-name-error" required>
+                    <span id="full-name-error" class="error"></span>
+                </div>
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" required>
+                    <span id="email-error" class="error"></span>
+                </div>
             </div>
-            <label>Subject
-                <input type="text" id="subject" name="subject" required>
-            </label>
-            <label>Message
-                <textarea id="message" name="message" rows="5" required></textarea>
-            </label>
+            <div class="field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" aria-describedby="subject-error" required>
+                <span id="subject-error" class="error"></span>
+            </div>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+                <span id="message-error" class="error"></span>
+            </div>
             <button type="submit">Check message</button>
             <p id="form-status" role="status"></p>
         </form>
