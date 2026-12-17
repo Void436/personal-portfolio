@@ -1,7 +1,4 @@
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
     color: white;
     background: radial-gradient(ellipse at center, #48398e, #241d55 75%);
 }
@@ -128,7 +125,7 @@ h1 span { color: #c7b8ff; }
 
 #start:hover { background: #e4dffb; }
 
-footer p { margin: 0; }
+footer { margin-top: 0; }
 
 @media (max-width: 30rem) and (orientation: portrait) {
     .game { padding-block: 1rem; }

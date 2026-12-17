@@ -4,6 +4,9 @@
 
 body {
     margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
     color: #192c35;
     background: #f7f8f5;
@@ -16,8 +19,28 @@ header, footer {
     padding: 1rem max(5%, calc((100% - 56rem) / 2));
 }
 
-header h1 {
-    margin: 0 0 0.75rem;
+footer, footer div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+}
+
+footer {
+    margin-top: auto;
+    justify-content: space-between;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: white;
+    text-underline-offset: 0.2rem;
 }
 
 nav {
@@ -45,9 +68,10 @@ nav a:hover, nav a[aria-current] {
         text-align: center;
     }
 
-    header h1 {
-        font-size: 1.5rem;
-        margin-bottom: 0.25rem;
+    footer, footer div {
+        justify-content: center;
+        column-gap: 0.75rem;
+        font-size: 0.9rem;
     }
 
     nav {
@@ -62,6 +86,7 @@ nav a:hover, nav a[aria-current] {
 }
 
 main {
+    width: 100%;
     max-width: 58rem;
     padding: 1rem;
     margin: 1rem auto 3rem;
@@ -79,10 +104,118 @@ a {
     color: #00596b;
 }
 
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-block: 1rem 2.5rem;
+}
+
+.intro h1 {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    margin: 0.5rem 0;
+}
+
+.intro p, .intro h2 {
+    margin: 0.5rem 0;
+}
+
+#greeting {
+    color: #00596b;
+    font-weight: bold;
+}
+
 .avatar {
-    width: 6rem;
-    height: 6rem;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 8rem;
+    height: 8rem;
     border-radius: 50%;
+    background: #193847;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    box-shadow: 0 0 0 6px #dcebea;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.actions a {
+    padding: 0.55rem 1rem;
+    border: 1px solid #00596b;
+    border-radius: 0.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.actions a:first-child, .actions a:hover {
+    background: #00596b;
+    color: white;
+}
+
+.actions a:first-child:hover {
+    background: #193847;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    border-top: 1px solid #c6d4d8;
+    padding-top: 1.75rem;
+}
+
+.home-grid h2 {
+    margin-top: 0;
+}
+
+.home-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.home-grid a {
+    font-weight: bold;
+}
+
+#skill-topics {
+    padding-left: 1.25rem;
+    line-height: 2.2;
+}
+
+@media (max-width: 40rem) {
+    .intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        margin-block: 0.5rem 1.75rem;
+    }
+
+    .avatar {
+        width: 4rem;
+        height: 4rem;
+        font-size: 1.1rem;
+        margin-left: 0.4rem;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .actions a {
+        padding-inline: 0.65rem;
+    }
 }
 
 button {

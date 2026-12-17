@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
+    <link rel="icon" href="images/color-recall.svg">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/details.js" defer></script>
 </head>
@@ -20,11 +21,16 @@
     </header>
     <main>
         <h1>About Me</h1>
-        <section>
-            <h2>Introduction</h2>
+        <section class="intro">
+            <div class="avatar" aria-hidden="true">SBH</div>
+            <div>
+                <h2>Skander Ben Hassen</h2>
+                <p>This portfolio follows my coursework from a <a href="projects/assignment-1/">first HTML page</a> to an interactive <a href="game.html">memory game</a>.</p>
+            </div>
         </section>
         <section>
-            <h2>Education</h2>
+            <h2>Mobile Web Programming</h2>
+            <p>The course covers how to structure a page, adapt it for different screen sizes and respond to user input.</p>
             <button type="button" class="details-button" aria-controls="course-topics" aria-expanded="false">Course topics</button>
             <ul id="course-topics" hidden>
                 <li>HTML forms, images, audio and video</li>
@@ -34,16 +40,22 @@
         </section>
         <section>
             <h2>Technical Skills</h2>
-        </section>
-        <section>
-            <h2>Interests</h2>
-        </section>
-        <section>
-            <h2>Career Goals</h2>
+            <ul>
+                <li>HTML forms and labels in the <a href="projects/assignment-3/">movie ticket form</a></li>
+                <li>CSS Grid and responsive layouts on the <a href="projects/assignment-7/">web services page</a></li>
+                <li>JavaScript arrays and DOM updates in the <a href="projects/assignment-9/">product manager</a></li>
+            </ul>
+            <a href="skills.html">Explore all skills</a>
         </section>
     </main>
     <footer>
-        <p>Copyright &copy; 2026</p>
+        <p>&copy; 2026 Skander Ben Hassen</p>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://github.com/Void436">GitHub</a>
+        </div>
     </footer>
 </body>
 </html>

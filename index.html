@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
+    <title>Skander Ben Hassen | Portfolio</title>
+    <link rel="icon" href="images/color-recall.svg">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
     <script src="js/details.js" defer></script>
 </head>
 <body>
     <header>
-        <h1>Personal Portfolio</h1>
         <nav>
             <a href="index.html" aria-current="page">Home</a>
             <a href="about.html">About Me</a>
@@ -21,26 +21,45 @@
         </nav>
     </header>
     <main>
-        <section>
-            <h2 id="greeting">Welcome to my portfolio</h2>
+        <section class="intro">
+            <div class="avatar" aria-hidden="true">SBH</div>
+            <div>
+                <p id="greeting">Welcome to my portfolio</p>
+                <h1>Skander Ben Hassen</h1>
+                <p>Explore nine Mobile Web Programming assignments and try a five-round memory game.</p>
+                <div class="actions">
+                    <a href="projects.html">View my projects</a>
+                    <a href="contact.html">Contact me</a>
+                </div>
+            </div>
         </section>
-        <section>
-            <h2>Skills</h2>
-            <button type="button" class="details-button" aria-expanded="false" aria-controls="skill-topics">Browse by topic</button>
-            <ul id="skill-topics" hidden>
-                <li><a href="skills.html#front-end">Front-End Development</a></li>
-                <li><a href="skills.html#programming">Programming Concepts</a></li>
-                <li><a href="skills.html#tools">Development Tools</a></li>
-            </ul>
-        </section>
-        <section>
-            <h2>Featured project</h2>
-            <p><a href="projects.html">View my projects</a></p>
-        </section>
-        <p><a href="contact.html">Contact me</a></p>
+        <div class="home-grid">
+            <section>
+                <h2>Featured project</h2>
+                <img src="images/projects/color-recall.png" width="800" height="460" alt="Color Recall game board with four numbered pads">
+                <p>Watch the pattern, then repeat it with taps or the number keys.</p>
+                <a href="game.html">Play Color Recall</a>
+            </section>
+            <section>
+                <h2>Skills</h2>
+                <p>See how the assignments use HTML forms, CSS Grid and JavaScript events. Open a skill for an example.</p>
+                <button type="button" class="details-button" aria-expanded="false" aria-controls="skill-topics">Browse by topic</button>
+                <ul id="skill-topics" hidden>
+                    <li><a href="skills.html#front-end">Front-End Development</a></li>
+                    <li><a href="skills.html#programming">Programming Concepts</a></li>
+                    <li><a href="skills.html#tools">Development Tools</a></li>
+                </ul>
+            </section>
+        </div>
     </main>
     <footer>
-        <p>Copyright &copy; 2026</p>
+        <p>&copy; 2026 Skander Ben Hassen</p>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://github.com/Void436">GitHub</a>
+        </div>
     </footer>
 </body>
 </html>

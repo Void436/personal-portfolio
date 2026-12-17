@@ -2,13 +2,13 @@
 
 [Open the portfolio](https://void436.github.io/personal-portfolio/) · [Play Color Recall](https://void436.github.io/personal-portfolio/game.html) · [Browse the assignments](https://void436.github.io/personal-portfolio/projects.html)
 
-This Mobile Web Programming portfolio brings together nine class assignments and a memory game. The six pages use HTML5, CSS and JavaScript. The site runs in the browser and is published on GitHub Pages by [Void436](https://github.com/Void436).
+This Mobile Web Programming portfolio by [Skander Ben Hassen](https://github.com/Void436) brings together nine class assignments and a memory game. The six pages use HTML5, CSS and JavaScript. The site runs in the browser on GitHub Pages.
 
 ## Explore the site
 
 - **Home and About** show a time-based greeting, links to skill categories and an expandable list of course topics.
 - **Skills** includes 18 examples. Select a skill to see how it works.
-- **Projects** lets you search by title and filter by technology. Each assignment links to a working example and its source files.
+- **Projects** lets you search by title and filter by technology. The result count updates as you type. Each card links to a working example and its source code.
 - **Contact** checks the four fields in your browser. The form is a validation demo and does not send email.
 
 ## Play Color Recall
@@ -38,7 +38,7 @@ Tested in Microsoft Edge on December 17, 2026.
 | Home | Open the site, expand Browse by topic and follow each link. | The greeting reflects the time of day and each link opens the matching skills section. |
 | About | Open and close Course topics. | The list appears and hides again. |
 | Skills | Open each of the 18 skill cards, then press Enter to close it. | Each card shows its own example. |
-| Projects | Search for Canada with JavaScript selected, then clear both controls. | The empty result message appears, then all projects return. All nine assignment pages and screenshots loaded. |
+| Projects | Search for Canada with JavaScript selected, clear both controls, then open Color Recall. | The count drops to zero, then all ten cards return. The game opens from its preview card. |
 | Game | Restart during a flash, finish five rounds, then play again and choose a wrong pad. | A win earns five points. A wrong choice ends the game. The best score stays until the page reloads. |
 | Contact | Try empty fields, spaces, an invalid email and a valid form. | Errors appear beside the fields. Valid input shows a confirmation without sending any data. |
 
