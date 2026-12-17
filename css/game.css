@@ -10,13 +10,7 @@ header, footer {
     background: #1c1743;
 }
 
-nav a {
-    text-decoration: none;
-}
-
 nav a:hover, nav a[aria-current] {
-    text-decoration: underline;
-    text-underline-offset: 0.4rem;
     text-decoration-color: #bcaaff;
 }
 
@@ -136,15 +130,39 @@ h1 span { color: #c7b8ff; }
 
 footer p { margin: 0; }
 
-@media (max-width: 30rem) {
-    nav {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 0.2rem;
-        text-align: center;
-    }
-
+@media (max-width: 30rem) and (orientation: portrait) {
     .game { padding-block: 1rem; }
     .rules { font-size: 0.95rem; }
     .scores, .board { max-width: 42svh; }
+}
+
+@media (orientation: landscape) and (max-height: 32rem) {
+    .game {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 1rem;
+        align-items: center;
+        max-width: 44rem;
+        padding-block: 1rem;
+    }
+
+    .game h1, .rules {
+        grid-column: 1 / -1;
+    }
+
+    .board {
+        grid-column: 1;
+        grid-row: 3 / 6;
+        max-width: 80svh;
+    }
+
+    .scores, #message, #start {
+        grid-column: 2;
+        margin: 0;
+    }
+
+    #start {
+        min-width: 0;
+        padding-inline: 0.5rem;
+    }
 }
