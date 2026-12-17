@@ -4,6 +4,7 @@ const message = document.getElementById("message");
 
 const sequence = [];
 let timer;
+let position = 0;
 
 function enablePads(enabled) {
     for (const pad of pads) {
@@ -38,6 +39,7 @@ function playPattern() {
     enablePads(false);
     start.disabled = true;
     sequence.length = 0;
+    position = 0;
 
     for (const pad of pads) {
         pad.classList.remove("lit");
@@ -59,10 +61,23 @@ function choosePad(index) {
     }
     const selected = pads[index];
     selected.classList.add("lit");
-    message.textContent = selected.getAttribute("aria-label");
     timer = setTimeout(function () {
         selected.classList.remove("lit");
     }, 250);
+
+    if (index !== sequence[position]) {
+        enablePads(false);
+        message.textContent = "Wrong pad! You matched " + position + " of " + sequence.length;
+        return;
+    }
+
+    position++;
+    if (position === sequence.length) {
+        enablePads(false);
+        message.textContent = "Pattern complete!";
+    } else {
+        message.textContent = "Correct! " + position + " of " + sequence.length;
+    }
 }
 
 start.addEventListener("click", playPattern);
