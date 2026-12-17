@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Direction Recall</title>
+    <title>Color Recall</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/game.css">
     <script src="js/game.js" defer></script>
@@ -20,16 +20,15 @@
         </nav>
     </header>
     <main class="game">
-        <h1>Direction Recall</h1>
-        <p>Watch the directions light up, then repeat them in order. Each round adds one step. Complete five rounds to win. A wrong move ends the game.</p>
-        <div class="board">
-            <button id="up" disabled>↑ Up</button>
-            <button id="left" disabled>← Left</button>
-            <button id="right" disabled>Right →</button>
-            <button id="down" disabled>↓ Down</button>
+        <h1>Color <span>Recall</span></h1>
+        <p class="rules">Watch three pads light up. When the pattern ends, practice repeating it by tapping the pads or pressing 1 to 4.</p>
+        <div class="board" role="group" aria-label="Color pads">
+            <button id="red" aria-label="1, red circle" disabled>1</button>
+            <button id="green" aria-label="2, green triangle" disabled>2</button>
+            <button id="blue" aria-label="3, blue diamond" disabled>3</button>
+            <button id="yellow" aria-label="4, yellow square" disabled>4</button>
         </div>
-        <p>Score <strong id="score">0</strong> / 5</p>
-        <p id="message" role="status">Press Start to preview one direction.</p>
+        <p id="message" role="status">Press Start to practice</p>
         <button id="start">Start</button>
     </main>
     <footer>
