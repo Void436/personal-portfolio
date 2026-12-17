@@ -55,14 +55,14 @@ function startGame() {
     }
     sequence = [];
     score.textContent = "0";
-    start.disabled = true;
+    start.textContent = "Restart";
     nextRound();
 }
 
 function endGame(result) {
     enablePads(false);
     message.textContent = result + " Score: " + score.textContent + "/" + rounds;
-    start.disabled = false;
+    start.textContent = "Play again";
 }
 
 function choosePad(index) {
