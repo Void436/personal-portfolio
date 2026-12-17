@@ -1,10 +1,15 @@
 const pads = document.querySelectorAll(".board button");
 const start = document.getElementById("start");
 const message = document.getElementById("message");
+const score = document.getElementById("score");
+const best = document.getElementById("best");
+const rounds = 5;
 
-const sequence = [];
-let timer;
+let sequence = [];
 let position = 0;
+let bestScore = 0;
+let timer;
+let feedbackTimer;
 
 function enablePads(enabled) {
     for (const pad of pads) {
@@ -16,8 +21,6 @@ function showStep(step) {
     if (step === sequence.length) {
         message.textContent = "Your turn";
         enablePads(true);
-        start.disabled = false;
-        start.textContent = "New pattern";
         return;
     }
 
@@ -34,20 +37,32 @@ function showStep(step) {
     }, 550);
 }
 
-function playPattern() {
-    clearTimeout(timer);
+function nextRound() {
     enablePads(false);
-    start.disabled = true;
-    sequence.length = 0;
     position = 0;
+    sequence.push(Math.floor(Math.random() * pads.length));
+    message.textContent = "Watch round " + sequence.length + " of " + rounds;
+    timer = setTimeout(function () {
+        showStep(0);
+    }, 850);
+}
 
+function startGame() {
+    clearTimeout(timer);
+    clearTimeout(feedbackTimer);
     for (const pad of pads) {
         pad.classList.remove("lit");
     }
-    for (let i = 0; i < 3; i++) {
-        sequence.push(Math.floor(Math.random() * pads.length));
-    }
-    showStep(0);
+    sequence = [];
+    score.textContent = "0";
+    start.disabled = true;
+    nextRound();
+}
+
+function endGame(result) {
+    enablePads(false);
+    message.textContent = result + " Score: " + score.textContent + "/" + rounds;
+    start.disabled = false;
 }
 
 function choosePad(index) {
@@ -55,32 +70,38 @@ function choosePad(index) {
         return;
     }
 
-    clearTimeout(timer);
+    clearTimeout(feedbackTimer);
     for (const pad of pads) {
         pad.classList.remove("lit");
     }
-    const selected = pads[index];
-    selected.classList.add("lit");
-    timer = setTimeout(function () {
-        selected.classList.remove("lit");
+    pads[index].classList.add("lit");
+    feedbackTimer = setTimeout(function () {
+        pads[index].classList.remove("lit");
     }, 250);
 
     if (index !== sequence[position]) {
-        enablePads(false);
-        message.textContent = "Wrong pad! You matched " + position + " of " + sequence.length;
+        endGame("Wrong pad!");
         return;
     }
 
     position++;
-    if (position === sequence.length) {
-        enablePads(false);
-        message.textContent = "Pattern complete!";
-    } else {
+    if (position < sequence.length) {
         message.textContent = "Correct! " + position + " of " + sequence.length;
+        return;
+    }
+
+    score.textContent = sequence.length;
+    bestScore = Math.max(bestScore, sequence.length);
+    best.textContent = bestScore;
+
+    if (sequence.length === rounds) {
+        endGame("You win!");
+    } else {
+        nextRound();
     }
 }
 
-start.addEventListener("click", playPattern);
+start.addEventListener("click", startGame);
 
 for (let i = 0; i < pads.length; i++) {
     pads[i].addEventListener("click", function () {

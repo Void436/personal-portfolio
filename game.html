@@ -21,15 +21,19 @@
     </header>
     <main class="game">
         <h1>Color <span>Recall</span></h1>
-        <p class="rules">Repeat the three flashes by tapping the pads or pressing 1 to 4. A wrong choice ends the pattern.</p>
+        <p class="rules">Repeat the pattern by tapping the pads or pressing 1 to 4. Each correct round earns a point and adds a color. Reach five points to win. One wrong move ends the game.</p>
+        <div class="scores">
+            <span>Score <strong id="score">0</strong></span>
+            <span>Best <strong id="best">0</strong></span>
+        </div>
         <div class="board" role="group" aria-label="Color pads">
             <button id="red" aria-label="1, red circle" disabled>1</button>
             <button id="green" aria-label="2, green triangle" disabled>2</button>
             <button id="blue" aria-label="3, blue diamond" disabled>3</button>
             <button id="yellow" aria-label="4, yellow square" disabled>4</button>
         </div>
-        <p id="message" role="status">Press Start to practice</p>
-        <button id="start">Start</button>
+        <p id="message" role="status">Press Start to play</p>
+        <button id="start">Start game</button>
     </main>
     <footer>
         <p>Copyright &copy; 2026</p>
