@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/validation.js" defer></script>
 </head>
 <body>
     <header>
@@ -14,11 +15,34 @@
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
             <a href="game.html">Game</a>
-            <a href="contact.html">Contact</a>
+            <a href="contact.html" aria-current="page">Contact</a>
         </nav>
     </header>
-    <main>
+    <main class="contact">
         <h1>Contact Me</h1>
+        <p>Find me on <a href="https://github.com/Void436">GitHub at @Void436</a>.</p>
+
+        <form id="contact-form" method="dialog">
+            <h2>Message form</h2>
+            <p>All fields are required. This demo checks your message in the browser without sending it.</p>
+
+            <div class="contact-row">
+                <label>Full name
+                    <input type="text" id="full-name" name="name" autocomplete="name" required>
+                </label>
+                <label>Email address
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </label>
+            </div>
+            <label>Subject
+                <input type="text" id="subject" name="subject" required>
+            </label>
+            <label>Message
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit">Check message</button>
+            <p id="form-status" role="status"></p>
+        </form>
     </main>
     <footer>
         <p>Copyright &copy; 2026</p>
