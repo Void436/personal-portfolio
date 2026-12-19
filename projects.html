@@ -4,17 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects</title>
-    <link rel="icon" href="images/color-recall.svg">
+    <link rel="icon" href="images/mark.svg">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/projects.js" defer></script>
+
 </head>
 <body>
     <header>
+        <a class="brand" href="index.html">SBH<span>.</span></a>
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="skills.html">Skills</a>
-            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="projects.html" class="active">Projects</a>
             <a href="game.html">Game</a>
             <a href="contact.html">Contact</a>
         </nav>
@@ -25,19 +26,47 @@
             <label>Search by title
                 <input type="search" id="search" placeholder="Find a project">
             </label>
-            <label>Technology
-                <select id="technology">
-                    <option value="">All technologies</option>
-                    <option>HTML</option>
-                    <option>CSS</option>
-                    <option>JavaScript</option>
+            <label>Project type
+                <select id="type">
+                    <option value="">All projects</option>
+                    <option value="coursework">Coursework</option>
+                    <option value="showcase">Game showcases</option>
                 </select>
             </label>
         </div>
-        <p id="project-count" role="status"></p>
+        <p id="count"></p>
         <div class="projects">
+            <article id="spooky" class="video-project">
+                <a class="project-preview" href="https://youtu.be/vkf3DlHe_Pw" target="_blank" rel="noopener"><img src="images/projects/spooky.webp" alt="Spooky Manor"></a>
+                <h2>Spooky Manor</h2>
+                <p>A horror game where you solve puzzles and escape a monster.</p>
+                <small>Unity, C#</small>
+                <div>
+                    <a href="https://youtu.be/vkf3DlHe_Pw" target="_blank" rel="noopener">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article id="turkey" class="video-project">
+                <a class="project-preview" href="https://youtu.be/9FHIoE-XXZQ" target="_blank" rel="noopener"><img src="images/projects/turkey.webp" alt="Cold Turkey"></a>
+                <h2>Cold Turkey</h2>
+                <p>A game about selling candy. I worked on map design.</p>
+                <small>Unity, C#</small>
+                <div>
+                    <a href="https://youtu.be/9FHIoE-XXZQ" target="_blank" rel="noopener">Watch on YouTube</a>
+                </div>
+            </article>
+
+            <article id="velocity" class="video-project">
+                <a class="project-preview" href="https://www.youtube.com/watch?v=RK-f13EyTaw" target="_blank" rel="noopener"><img src="images/projects/velocity.webp" alt="Velocity Lab"></a>
+                <h2>Velocity Lab</h2>
+                <p>A surf game focused on momentum. I worked on level design and sound effects.</p>
+                <small>Unreal Engine 5, Map design, Sound design</small>
+                <div>
+                    <a href="https://www.youtube.com/watch?v=RK-f13EyTaw" target="_blank" rel="noopener">Watch on YouTube</a>
+                </div>
+            </article>
             <article>
-                <img src="images/projects/color-recall.png" alt="Four numbered pads with a circle, triangle, diamond and square" width="800" height="460">
+                <img src="images/projects/color-recall.png" alt="Four numbered colored pads" width="800" height="460">
                 <h2>Color Recall</h2>
                 <p>Watch the pads light up and repeat the pattern. Remember one more step each round to reach five points.</p>
                 <small>HTML, CSS, JavaScript</small>
@@ -147,5 +176,6 @@
             <a href="https://github.com/Void436">GitHub</a>
         </div>
     </footer>
+    <script src="js/projects.js"></script>
 </body>
 </html>

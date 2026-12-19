@@ -4,36 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Color Recall</title>
-    <link rel="icon" href="images/color-recall.svg">
+    <link rel="icon" href="images/mark.svg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/game.css">
-    <script src="js/game.js" defer></script>
+
 </head>
 <body>
     <header>
+        <a class="brand" href="index.html">SBH<span>.</span></a>
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
-            <a href="game.html" aria-current="page">Game</a>
+            <a href="game.html" class="active">Game</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
     <main class="game">
         <h1>Color <span>Recall</span></h1>
-        <p class="rules">Repeat the pattern by tapping the pads or pressing 1 to 4. Each correct round earns a point and adds a color. Reach five points to win. One wrong move ends the game.</p>
+        <p class="rules">Watch the colors light up, then repeat the pattern using the pads or keys 1 to 4. Each round adds one color. Complete five rounds to win.</p>
         <div class="scores">
             <span>Score <strong id="score">0</strong></span>
             <span>Best <strong id="best">0</strong></span>
+            <span>Time <strong id="time">0s</strong></span>
         </div>
-        <div class="board" role="group" aria-label="Color pads">
-            <button id="red" aria-label="1, red circle" disabled>1</button>
-            <button id="green" aria-label="2, green triangle" disabled>2</button>
-            <button id="blue" aria-label="3, blue diamond" disabled>3</button>
-            <button id="yellow" aria-label="4, yellow square" disabled>4</button>
-        </div>
-        <p id="message" role="status">Press Start to play</p>
+        <div class="board" id="board"></div>
+        <p id="message">Press Start to play</p>
         <button id="start">Start game</button>
     </main>
     <footer>
@@ -45,5 +42,6 @@
             <a href="https://github.com/Void436">GitHub</a>
         </div>
     </footer>
+    <script src="js/game.js"></script>
 </body>
 </html>

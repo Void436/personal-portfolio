@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skander Ben Hassen | Portfolio</title>
-    <link rel="icon" href="images/color-recall.svg">
+    <link rel="icon" href="images/mark.svg">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
-    <script src="js/details.js" defer></script>
+
+
 </head>
 <body>
     <header>
+        <a class="brand" href="index.html">SBH<span>.</span></a>
         <nav>
-            <a href="index.html" aria-current="page">Home</a>
+            <a href="index.html" class="active">Home</a>
             <a href="about.html">About Me</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
@@ -22,32 +23,71 @@
     </header>
     <main>
         <section class="intro">
-            <div class="avatar" aria-hidden="true">SBH</div>
             <div>
-                <p id="greeting">Welcome to my portfolio</p>
-                <h1>Skander Ben Hassen</h1>
-                <p>Explore nine Mobile Web Programming assignments and try a five-round memory game.</p>
+                <p class="label">Welcome to my portfolio</p>
+                <h1>Skander<br>Ben Hassen<span>.</span></h1>
+                <p class="lead">Game Development Student | Montréal, Québec<br>I study Computer Science Technology at LaSalle College. I build games in Unity and Unreal Engine, develop websites with JavaScript and enjoy working on level design and 3D environments.</p>
                 <div class="actions">
-                    <a href="projects.html">View my projects</a>
-                    <a href="contact.html">Contact me</a>
+                    <a href="projects.html">View projects ↗</a>
+                    <a href="contact.html">Get in touch</a>
                 </div>
             </div>
+            <section class="intro-skills">
+                <h2>What I work with</h2>
+                <ul class="tags">
+                    <li>Unity / C#</li>
+                    <li>Unreal Engine 5</li>
+                    <li>Level & map design</li>
+                    <li>HTML, CSS & JavaScript</li>
+                    <li>Node.js / React</li>
+                    <li>Git & GitHub</li>
+                </ul>
+                <a href="skills.html">View my skills</a>
+            </section>
         </section>
+        <section class="featured">
+            <h2>Latest game projects</h2>
+            <button id="detailsBtn" type="button" onclick="showProjectDetails()">Show project details</button>
+            <div class="featured-grid">
+                <article>
+                    <h3>Spooky Manor</h3>
+                    <p>Unity</p>
+                    <p class="project-details" hidden>A horror game where you solve puzzles and escape a monster.</p>
+                    <a href="projects.html#spooky">View showcase</a>
+                </article>
+                <article>
+                    <h3>Cold Turkey</h3>
+                    <p>Unity · Team project</p>
+                    <p class="project-details" hidden>A game about selling candy. I worked on map design.</p>
+                    <a href="projects.html#turkey">View showcase</a>
+                </article>
+                <article>
+                    <h3>Velocity Lab</h3>
+                    <p>Unreal Engine 5 · Map design</p>
+                    <p class="project-details" hidden>A surf game focused on momentum. I worked on level design and sound effects.</p>
+                    <a href="projects.html#velocity">View showcase</a>
+                </article>
+            </div>
+        </section>
+
         <div class="home-grid">
             <section>
-                <h2>Featured project</h2>
-                <img src="images/projects/color-recall.png" width="800" height="460" alt="Color Recall game board with four numbered pads">
-                <p>Watch the pattern, then repeat it with taps or the number keys.</p>
-                <a href="game.html">Play Color Recall</a>
+                <p class="label">Browser game</p>
+                <h2>Color Recall</h2>
+                <p>Repeat patterns of colored pads across five rounds. Play with the number keys or tap the pads.</p>
+                <a href="game.html">Play the game →</a>
             </section>
             <section>
-                <h2>Skills</h2>
-                <p>See how the assignments use HTML forms, CSS Grid and JavaScript events. Open a skill for an example.</p>
-                <button type="button" class="details-button" aria-expanded="false" aria-controls="skill-topics">Browse by topic</button>
-                <ul id="skill-topics" hidden>
-                    <li><a href="skills.html#front-end">Front-End Development</a></li>
-                    <li><a href="skills.html#programming">Programming Concepts</a></li>
+                <h2>Technical skills</h2>
+                <p>Game development, programming, web development and the tools I use.</p>
+                <button type="button" class="details-button" onclick="showDetails('topics')">Browse by topic</button>
+                <ul id="topics" hidden>
+                    <li><a href="skills.html#games">Game Development</a></li>
+                    <li><a href="skills.html#front">Front-End Development</a></li>
+                    <li><a href="skills.html#back">Back-End & Databases</a></li>
+                    <li><a href="skills.html#coding">Programming Concepts</a></li>
                     <li><a href="skills.html#tools">Development Tools</a></li>
+                    <li><a href="skills.html#other">Other Skills</a></li>
                 </ul>
             </section>
         </div>
@@ -61,5 +101,7 @@
             <a href="https://github.com/Void436">GitHub</a>
         </div>
     </footer>
+    <script src="js/main.js"></script>
+    <script src="js/details.js"></script>
 </body>
 </html>

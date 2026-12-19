@@ -4,53 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Me</title>
-    <link rel="icon" href="images/color-recall.svg">
+    <link rel="icon" href="images/mark.svg">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/validation.js" defer></script>
+
 </head>
 <body>
     <header>
+        <a class="brand" href="index.html">SBH<span>.</span></a>
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
             <a href="game.html">Game</a>
-            <a href="contact.html" aria-current="page">Contact</a>
+            <a href="contact.html" class="active">Contact</a>
         </nav>
     </header>
     <main class="contact">
         <h1>Contact Me</h1>
-        <p>Skander Ben Hassen · <a href="https://github.com/Void436">@Void436 on GitHub</a></p>
+        <h2>Skander Ben Hassen</h2>
+        <p>Montréal, Québec, Canada</p>
+        <p><a href="mailto:skander436bh@gmail.com">skander436bh@gmail.com</a> · <a href="https://github.com/Void436">@Void436 on GitHub</a></p>
 
-        <form id="contact-form" method="dialog">
+        <form id="form" novalidate>
             <h2>Message form</h2>
-            <p>All fields are required. This demo checks your message in the browser without sending it.</p>
 
             <div class="contact-row">
                 <div class="field">
-                    <label for="full-name">Full name</label>
-                    <input type="text" id="full-name" name="name" autocomplete="name" aria-describedby="full-name-error" required>
-                    <span id="full-name-error" class="error"></span>
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <span id="nameError" class="error"></span>
                 </div>
                 <div class="field">
                     <label for="email">Email address</label>
-                    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" required>
-                    <span id="email-error" class="error"></span>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <span id="emailError" class="error"></span>
                 </div>
             </div>
             <div class="field">
                 <label for="subject">Subject</label>
-                <input type="text" id="subject" name="subject" aria-describedby="subject-error" required>
-                <span id="subject-error" class="error"></span>
+                <input type="text" id="subject" name="subject" required>
+                <span id="subjectError" class="error"></span>
             </div>
             <div class="field">
                 <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
-                <span id="message-error" class="error"></span>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <span id="messageError" class="error"></span>
             </div>
-            <button type="submit">Check message</button>
-            <p id="form-status" role="status"></p>
+            <button type="submit">Submit message</button>
+            <p id="status"></p>
         </form>
     </main>
     <footer>
@@ -62,5 +64,6 @@
             <a href="https://github.com/Void436">GitHub</a>
         </div>
     </footer>
+    <script src="js/validation.js"></script>
 </body>
 </html>

@@ -1,10 +1,29 @@
-const detailButtons = document.querySelectorAll(".details-button");
+function showDetails(id) {
 
-for (const button of detailButtons) {
-    const details = document.getElementById(button.getAttribute("aria-controls"));
+    let details = document.getElementById(id);
 
-    button.addEventListener("click", function () {
-        details.hidden = !details.hidden;
-        button.setAttribute("aria-expanded", String(!details.hidden));
-    });
+    if (details.hidden) {
+
+        details.hidden = false;
+
+    } else {
+
+        details.hidden = true;
+
+    }
+
+}
+
+
+function filterSkills() {
+
+    const selected = document.getElementById("category").value;
+    const categories = document.querySelectorAll(".skill-category");
+
+    for (let i = 0; i < categories.length; i++) {
+
+        categories[i].hidden = selected !== "all" && selected !== categories[i].id;
+
+    }
+
 }

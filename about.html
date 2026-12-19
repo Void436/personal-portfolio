@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
-    <link rel="icon" href="images/color-recall.svg">
+    <link rel="icon" href="images/mark.svg">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/details.js" defer></script>
+
 </head>
 <body>
     <header>
+        <a class="brand" href="index.html">SBH<span>.</span></a>
         <nav>
             <a href="index.html">Home</a>
-            <a href="about.html" aria-current="page">About Me</a>
+            <a href="about.html" class="active">About Me</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
             <a href="game.html">Game</a>
@@ -21,30 +22,47 @@
     </header>
     <main>
         <h1>About Me</h1>
-        <section class="intro">
-            <div class="avatar" aria-hidden="true">SBH</div>
-            <div>
-                <h2>Skander Ben Hassen</h2>
-                <p>This portfolio follows my coursework from a <a href="projects/assignment-1/">first HTML page</a> to an interactive <a href="game.html">memory game</a>.</p>
-            </div>
-        </section>
-        <section>
-            <h2>Mobile Web Programming</h2>
-            <p>The course covers how to structure a page, adapt it for different screen sizes and respond to user input.</p>
-            <button type="button" class="details-button" aria-controls="course-topics" aria-expanded="false">Course topics</button>
-            <ul id="course-topics" hidden>
-                <li>HTML forms, images, audio and video</li>
-                <li>Responsive layouts with Flexbox and CSS Grid</li>
-                <li>JavaScript functions, arrays and objects</li>
-            </ul>
-        </section>
+        <p class="lead">I study video game programming at LaSalle College in Montréal. Before moving into game development, I worked with engineers on technical drawings and helped track progress on a construction site. Now I’m interested in using 3D environments to show people what a building could look like before it’s built.</p>
+        <p>I have experience in construction and real estate and I am also interested in business, finance and how technology can improve design and property visualization. I am fluent in English, French and Arabic.</p>
+        <div class="home-grid">
+            <section>
+                <h2>Education & training</h2>
+                <h3>LaSalle College · 2024-2027</h3>
+                <p>DEC in Computer Science Technology, Video Game Programming · Montréal, Québec, Canada<br>R-score: 29.5</p>
+                <h3>Baccalauréat en informatique · 2020-2023</h3>
+                <p>Ali Bourguiba, Kalaa Kbira, Tunisia · 2019-2023<br>Distinction: Fairly Good<br>Programming, database design and web technologies: Python, JavaScript, HTML, CSS, PHP and MySQL.</p>
+                <button type="button" class="details-button" onclick="showDetails('training')">Training and certifications</button>
+                <ul id="training" hidden>
+                    <li>ASP Construction health and safety card, Québec (2025) — 30-hour health and safety training for construction sites.</li>
+                    <li>Project Management Professional training, 35 PDUs, The Team, Tunisia (2024) — project initiation, planning, execution and coordination.</li>
+                    <li>Full-stack JavaScript development bootcamp, GoMyCode, Tunisia (2023-2024) — JavaScript, Node.js, React and MySQL.</li>
+                    <li>Game development, levels 1 and 2, GoMyCode, Tunisia (2019-2020) — Unity, C#, 2D and 3D mechanics and interactive systems.</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Work experience</h2>
+                <h3>Galène Immobilière</h3>
+                <small>Construction site assistant · Jan-Aug 2024</small>
+                <p>I assisted with on-site coordination, checked progress against project plans, tracked materials and helped prepare reports while learning the construction workflow.</p>
+                <h3>Polyfluides Ingénierie Export</h3>
+                <small>Technician / drafter and designer · Jul-Dec 2023</small>
+                <p>I prepared technical drawings with engineers, checked site work against specifications and kept project documentation up to date.</p>
+            </section>
+        </div>
+        <div class="home-grid">
+            <section>
+                <h2>Interests</h2>
+                <p>Game development, map design, cars, construction, real estate, architecture, business and finance.</p>
+            </section>
+            <section>
+                <h2>Career goals</h2>
+                <p>I want to develop my skills as a game and software developer, improve my level design and programming skills, and explore 3D visualization for architecture and real estate.</p>
+            </section>
+        </div>
+
         <section>
             <h2>Technical Skills</h2>
-            <ul>
-                <li>HTML forms and labels in the <a href="projects/assignment-3/">movie ticket form</a></li>
-                <li>CSS Grid and responsive layouts on the <a href="projects/assignment-7/">web services page</a></li>
-                <li>JavaScript arrays and DOM updates in the <a href="projects/assignment-9/">product manager</a></li>
-            </ul>
+            <p>Unity, Unreal Engine 5, C#, C++, Python, HTML, CSS, JavaScript, React, Node.js, PHP, MySQL, responsive design and GitHub.</p>
             <a href="skills.html">Explore all skills</a>
         </section>
     </main>
@@ -57,5 +75,6 @@
             <a href="https://github.com/Void436">GitHub</a>
         </div>
     </footer>
+    <script src="js/details.js"></script>
 </body>
 </html>

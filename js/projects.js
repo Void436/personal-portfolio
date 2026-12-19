@@ -1,52 +1,96 @@
 const search = document.getElementById("search");
-const technology = document.getElementById("technology");
-const projectCount = document.getElementById("project-count");
+const projectType = document.getElementById("type");
+const projectCount = document.getElementById("count");
 
 class Project {
+
     constructor(card) {
+
         this.card = card;
-        this.title = Project.normalize(card.querySelector("h2").textContent);
-        this.tools = card.querySelector("small").textContent.split(", ");
+        this.title = card.querySelector("h2").textContent;
+        this.type = "coursework";
+
     }
 
     static normalize(text) {
-        return text.trim().toLowerCase();
+
+        return text.toLowerCase().trim();
+
     }
 
-    matches(query, tool) {
-        return this.title.includes(query) && (tool === "" || this.tools.includes(tool));
+    matches(query, type) {
+
+        return Project.normalize(this.title).includes(query) && (type === "" || this.type === type);
+
     }
+
+}
+
+class VideoProject extends Project {
+
+    constructor(card) {
+
+        super(card);
+        this.type = "showcase";
+
+    }
+
 }
 
 const cards = document.querySelectorAll(".projects article");
-const projects = Array.from(cards, card => new Project(card));
+const projects = [];
+
+for (let i = 0; i < cards.length; i++) {
+
+    if (cards[i].classList.contains("video-project")) {
+
+        projects.push(new VideoProject(cards[i]));
+
+    } else {
+
+        projects.push(new Project(cards[i]));
+
+    }
+
+}
+
 
 function filterProjects() {
-    const query = Project.normalize(search.value);
-    let matches = 0;
-    let index = 0;
 
-    while (index < projects.length) {
-        const project = projects[index];
-        project.card.hidden = !project.matches(query, technology.value);
+    let query = Project.normalize(search.value);
+    let matches = 0;
+    let i = 0;
+
+    while (i < projects.length) {
+
+        let project = projects[i];
+        project.card.hidden = !project.matches(query, projectType.value);
+
         if (!project.card.hidden) {
+
             matches++;
+
         }
-        index++;
+
+        i++;
+
     }
 
     switch (matches) {
+
         case 0:
-            projectCount.textContent = "No matching projects. Try a different title or technology.";
+            projectCount.textContent = "No matching projects.";
             break;
         case 1:
             projectCount.textContent = "1 project";
             break;
         default:
             projectCount.textContent = matches + " projects";
+
     }
+
 }
 
-technology.addEventListener("change", filterProjects);
+projectType.addEventListener("change", filterProjects);
 search.addEventListener("input", filterProjects);
 filterProjects();

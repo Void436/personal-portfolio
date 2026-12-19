@@ -1,56 +1,61 @@
-const form = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
-const fields = form.querySelectorAll("[required]");
-const requiredMessages = {
-    name: "Enter your full name.",
-    email: "Enter your email address.",
-    subject: "Add a subject.",
-    message: "Write a message."
-};
-
-form.noValidate = true;
+const form = document.getElementById("form");
+const formStatus = document.getElementById("status");
+const fields = form.querySelectorAll("input, textarea");
 
 function validateField(field) {
-    const value = field.value.trim();
-    const error = document.getElementById(field.id + "-error");
+
     let message = "";
 
-    if (value === "") {
-        message = requiredMessages[field.name];
-    } else if (field.type === "email") {
-        const [local, domain] = value.split("@");
-        if (field.validity.typeMismatch || !domain || !domain.includes(".") ||
-            local.startsWith(".") || local.endsWith(".") || local.includes("..")) {
-            message = "Use an address like name@example.com.";
-        }
+    if (field.value.trim() === "") {
+
+        message = "This field is required.";
+
+    } else if (field.type === "email" && (field.validity.typeMismatch || !field.value.includes("."))) {
+
+        message = "Enter a valid email.";
+
     }
 
-    error.textContent = message;
-    field.setAttribute("aria-invalid", String(message !== ""));
-    return message === "";
+    document.getElementById(field.id + "Error").textContent = message;
+
+    if (message !== "") {
+
+        field.classList.add("invalid");
+        return false;
+
+    } else {
+
+        field.classList.remove("invalid");
+        return true;
+
+    }
+
 }
 
+
 form.addEventListener("submit", function (event) {
+
     event.preventDefault();
-    let firstError = null;
-    for (const field of fields) {
-        const valid = validateField(field);
-        if (!valid && !firstError) {
-            firstError = field;
+    let valid = true;
+
+    for (let i = 0; i < fields.length; i++) {
+
+        if (!validateField(fields[i])) {
+
+            valid = false;
+
         }
+
     }
 
-    if (firstError) {
-        formStatus.textContent = "Check the highlighted fields.";
-        firstError.focus();
+    if (valid) {
+
+        formStatus.textContent = "All fields passed the check. No message was sent.";
+
     } else {
-        formStatus.textContent = "All fields passed the check.";
-    }
-});
 
-form.addEventListener("input", function (event) {
-    formStatus.textContent = "";
-    if (event.target.hasAttribute("aria-invalid")) {
-        validateField(event.target);
+        formStatus.textContent = "Check the highlighted fields.";
+
     }
+
 });
